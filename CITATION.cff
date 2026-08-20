@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: channelscrape
+message: If you use this software, please cite it.
+type: software
+authors:
+  - family-names: Pandey
+    given-names: Vishwas
+repository-code: "https://github.com/pandeyvishwas51-oss/channelscrape"
+abstract: >-
+  A pluggable framework for scraping product data from e-commerce channels,
+  with polite-by-default fetching, typed results, and an availability monitor.
+license: MIT
+version: 0.1.0

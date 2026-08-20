@@ -1,0 +1,23 @@
+# channelscrape
+
+> A pluggable Python framework for scraping product data from e-commerce
+> channels. One adapter per site, a polite HTTP client that honours robots.txt
+> and rate-limits, typed Product/Offer/Availability results, and a price and
+> stock monitor.
+
+## What it is
+- A framework, not a finished scraper for any one site. You add channels as
+  small adapter files.
+- Ships a working `books-sandbox` adapter against books.toscrape.com (a site
+  built for scraping practice) so it runs end to end with no terms to accept.
+
+## Key pieces
+- `channelscrape.base.BaseAdapter`: implement `search()` and `product()`.
+- `channelscrape.base.PoliteClient`: robots.txt aware, rate-limited, retrying.
+- `channelscrape.models`: `Product`, `Offer`, `Availability`.
+- `channelscrape.monitor`: report price and stock changes across runs.
+- CLI: `channelscrape channels | search | product | monitor`.
+
+## Responsible use
+Read each site's Terms of Service and robots.txt first. Prefer official APIs.
+Do not use it to defeat bot protection or gather personal data.
